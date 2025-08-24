@@ -1,0 +1,81 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: bisque;
+}
+i{
+    font-size: 35px;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60vw;
+    height: max-content;
+   margin-top: 3%;
+}
+.progress{
+    height: 60px;
+    width: 60px;
+    background-color: aliceblue;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+}
+.line{
+    height: 6px;
+    width: 100px;
+    background-color: rgb(26, 224, 69);
+    border-radius: 30px;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60vw;
+    margin-top: 10vh;
+    position: relative;
+}
+button{
+    background-color: aliceblue;
+    border: 2px solid black;
+    font-size: larger;
+    width: 20%;
+    height: 40px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+button:active{
+    background-color: aquamarine;
+    transition-duration: 0.25s;
+}
+.rest{
+    background-color: aliceblue;
+    border: 2px solid black;
+    font-size: medium;
+    width: 10%;
+    height: 30px;
+    border-radius: 30px;
+    font-weight: 500;
+    position: absolute;
+    opacity: 0.6;
+    right: 0px;
+}
+.rest:active{
+    background-color: rgb(128, 3, 3);
+    transition-duration: 0.25s;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+h1{
+    width: 60vw;
+    align-items: center;
+    height: max-content;
+}
